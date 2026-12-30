@@ -5,21 +5,200 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TileKiln — Stacked Tiles &amp; 90° Prism Rail Puzzle</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1D1C1A; background: #FAF8F4; }
-    h1, h2 { font-family: Georgia, serif; }
-    .card { background: #F2EFE7; border-radius: 16px; padding: 20px 24px; margin: 20px 0; }
-    a { color: #D65A42; font-weight: 600; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    :root {
+      --bg: #FAF8F4;
+      --card: #FFFFFF;
+      --ink: #1C1C1E;
+      --accent: #D65A42;
+      --muted: #6B6861;
+      --border: rgba(28, 28, 30, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    h1 {
+      font-family: Georgia, "New York", serif;
+      font-size: 44px;
+      margin: 8px 0 12px;
+      letter-spacing: -0.5px;
+    }
+    .tagline {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto 24px;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+    }
+    .cta-secondary {
+      display: inline-block;
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 15px;
+      margin-left: 8px;
+    }
+    .challenge-card {
+      display: none;
+      background: var(--card);
+      border: 2px solid var(--accent);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+    .challenge-card h2 {
+      margin-top: 6px;
+      margin-bottom: 8px;
+    }
+    .challenge-actions {
+      margin-top: 18px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-family: Georgia, "New York", serif;
+      font-size: 22px;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+    li { margin-bottom: 8px; }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--ink);
+      margin: 0 10px;
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
-  <h1>TileKiln</h1>
-  <p>A crisp, tactile one-handed iPhone puzzle game. Launch color-coded carts onto the looping rail to shatter stacked tiles, peek beneath upper layers to plan ahead, and bend 90° Prism Tile chains to clear every kiln offline.</p>
-  <div class="card">
-    <h2>Links</h2>
-    <p><a href="support.html">Support &amp; Gameplay Guide</a></p>
-    <p><a href="privacy.html">Privacy Policy</a></p>
+  <div class="wrap">
+    <section id="challenge-banner" class="challenge-card" aria-live="polite">
+      <div class="eyebrow" style="color: var(--accent);">Head-to-Head Kiln Challenge</div>
+      <h2 id="challenge-title">Play This Exact TileKiln Board</h2>
+      <p id="challenge-detail" class="tagline" style="font-size: 16px; margin-bottom: 0;"></p>
+      <div class="challenge-actions">
+        <a id="open-in-app-btn" class="cta" href="#">Open in TileKiln</a>
+        <a class="cta-secondary" href="https://apps.apple.com/app/id6852881988">Get TileKiln on App Store</a>
+      </div>
+    </section>
+
+    <header>
+      <div class="eyebrow">iPhone Stacked-Tile Puzzle</div>
+      <h1>TileKiln</h1>
+      <p class="tagline">Launch color-coded carts onto the looping rail to shatter stacked ceramic tiles, peek beneath upper layers to plan ahead, and bend 90° Prism Tile chains — 100% offline.</p>
+      <a class="cta" href="https://apps.apple.com/app/id6852881988">Download on the App Store</a>
+    </header>
+
+    <section class="card">
+      <h2>3D Peek-Under Planning. 90° Prism Chains.</h2>
+      <ul>
+        <li><strong>Tap to Loop:</strong> Launch numbered color carts onto the rounded-rectangle rail to shatter exposed edge tiles of the same color.</li>
+        <li><strong>Peek Under Stacks of Tiles:</strong> Watch the colored tiles peeking beneath upper layers to plan which colors unlock next.</li>
+        <li><strong>90° Prism Tiles:</strong> Any cart hitting an iridescent Prism Tile shatters it and refracts 90° to shatter an adjacent tile of <em>any</em> color.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Built for Daily Ritual &amp; Endless Mastery</h2>
+      <ul>
+        <li><strong>Global Daily Kiln:</strong> One identical kiln worldwide every day with streaks, Daily Streak Freeze, and a full Calendar Archive.</li>
+        <li><strong>Endless Unbeaten Streaks:</strong> Play Easy through Expert kilns to unlock weekly perks and bonus boosters every 10 clean wins.</li>
+        <li><strong>Editorial Craft:</strong> 120fps SpriteKit motion, custom audio &amp; haptics, swappable ceramic craft themes, Colorblind Marks, and zero gameplay banners.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support &amp; FAQ</a>
+      </p>
+      <p>&copy; 2026 HCI Labs &middot; Contact: <a href="mailto:support@tilekiln.hcilabs.com">support@tilekiln.hcilabs.com</a></p>
+    </footer>
   </div>
-  <p style="color:#6F6A61; font-size: 14px;">&copy; 2026 HCI Labs &middot; Contact: <a href="mailto:support@tilekiln.hcilabs.com">support@tilekiln.hcilabs.com</a></p>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var code = params.get("c");
+      if (!code) return;
+      var dashIdx = code.indexOf("-");
+      if (dashIdx <= 0 || dashIdx >= code.length - 1) return;
+      var diff = code.slice(0, dashIdx).toLowerCase();
+      var seed = code.slice(dashIdx + 1).replace(/[^a-zA-Z0-9_]/g, "");
+      var allowed = ["easy", "medium", "hard", "expert"];
+      if (!seed || allowed.indexOf(diff) === -1) return;
+
+      var diffLabel = diff.charAt(0).toUpperCase() + diff.slice(1);
+      var score = parseInt(params.get("t") || "0", 10);
+      var scoreText = "";
+      if (!isNaN(score) && score > 0) {
+        scoreText = " Can you beat " + score.toLocaleString("en-US") + " pts?";
+      }
+
+      var deepLink = "tilekiln://challenge?c=" + encodeURIComponent(diff + "-" + seed);
+      if (!isNaN(score) && score > 0) {
+        deepLink += "&t=" + score;
+      }
+
+      document.getElementById("challenge-title").textContent =
+        "Challenge: " + diffLabel + " Kiln";
+      document.getElementById("challenge-detail").textContent =
+        "Open this exact TileKiln stacked-tile puzzle on your iPhone." + scoreText;
+      document.getElementById("open-in-app-btn").href = deepLink;
+      document.getElementById("challenge-banner").style.display = "block";
+    })();
+  </script>
 </body>
 </html>
