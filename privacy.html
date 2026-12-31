@@ -5,21 +5,123 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TileKiln — Privacy Policy</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1D1C1A; background: #FAF8F4; }
-    h1, h2 { font-family: Georgia, serif; }
+    :root {
+      --bg: #FAF8F4;
+      --card: #FFFFFF;
+      --ink: #1C1C1E;
+      --muted: #6B6861;
+      --border: rgba(28, 28, 30, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Roboto", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    .back {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    h1 {
+      font-family: Georgia, "New York", serif;
+      font-size: 34px;
+      margin: 14px 0 6px;
+    }
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-family: Georgia, "New York", serif;
+      font-size: 20px;
+      margin-top: 0;
+    }
+    a { color: var(--ink); }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--ink);
+      margin: 0 10px;
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
-  <h1>TileKiln Privacy Policy</h1>
-  <p><strong>Effective Date:</strong> December 27, 2026</p>
-  <p>TileKiln is designed as an offline-first iPhone puzzle game. We do not collect, store, or sell your personal information on our own servers.</p>
-  <h2>Local Data &amp; Notifications</h2>
-  <p>Your Infinite Kiln progress, Daily Kiln streaks, high scores, booster counts, notification reminder preferences, and theme selections are stored locally on your device using iOS UserDefaults. Optional Daily Kiln reminders are scheduled locally on your device without any external push server.</p>
-  <h2>Advertising &amp; Consent</h2>
-  <p>The free version of TileKiln uses Google AdMob to display optional Rewarded Video ads and occasional interstitial ads. Where required by law (GDPR/CCPA), Google's User Messaging Platform requests your consent, and iOS App Tracking Transparency (ATT) lets you control tracking permissions. Purchasing TileKiln Pro permanently removes forced ads.</p>
-  <h2>Game Center &amp; In-App Purchases</h2>
-  <p>Optional leaderboards are powered by Apple Game Center, and purchases are processed securely by Apple StoreKit.</p>
-  <h2>Contact</h2>
-  <p>Questions? Contact HCI Labs support at <a href="mailto:support@tilekiln.hcilabs.com">support@tilekiln.hcilabs.com</a>.</p>
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; Back to TileKiln</a>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective Date: December 30, 2026</p>
+
+    <div class="card">
+      <h2>1. Summary</h2>
+      <p>TileKiln is designed to be privacy-first and offline-first. Kilns are generated 100% locally on your device, and we do not require account registration or operate personal user-data servers.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>Your Endless Kiln progress, Daily Kiln streaks, high scores, booster counts, reminder preferences, theme selection, and settings are stored locally on your device using platform-standard local storage (<code>UserDefaults</code> on iOS). Optional Daily Kiln reminders are scheduled locally on your device without any external push server.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. In-App Purchases (Apple StoreKit)</h2>
+      <p>Optional one-time purchases (TileKiln Pro, Starter Pack, Booster Packs, and Theme Packs) are processed entirely by Apple StoreKit. We never receive or store your payment card or Apple Account billing details.</p>
+    </div>
+
+    <div class="card">
+      <h2>4. Advertising, Regional Consent (UMP) &amp; Ad Identifiers</h2>
+      <p>The free version of TileKiln may display optional rewarded video ads and light, frequency-capped interstitial ads provided by Google AdMob. TileKiln Pro removes forced ads forever.</p>
+      <p>In accordance with Google's User Messaging Platform (UMP) for regional privacy regulations (including GDPR, UK GDPR, and US state privacy laws) and Apple's App Tracking Transparency (ATT), we request consent before starting advertising personalization. Manage tracking anytime in <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>, or where applicable directly inside TileKiln under <strong>Settings &rarr; Manage Privacy Preferences</strong>.</p>
+      <p>Learn more about how Google handles advertising data at <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google's Advertising Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Privacy-First Anonymous Product Analytics</h2>
+      <p>To understand aggregate gameplay health and feature usage (such as kiln completion rates and store visits), TileKiln sends lightweight, strictly anonymous product events to <strong>PostHog</strong> (US Cloud) using a random, per-install hashed token. We disable user profiles, discard client IP addresses at ingestion, and never collect personal information, account IDs, or advertising identifiers in analytics.</p>
+    </div>
+
+    <div class="card">
+      <h2>6. Leaderboards (Apple Game Center)</h2>
+      <p>If you choose to sign in to Apple Game Center, your highest kiln, Daily Kiln solve times, streaks, and prism chains may be submitted to leaderboards managed under <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apple's Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>TileKiln does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction). If you believe personal information has been shared inadvertently, please contact us so we can address it promptly.</p>
+    </div>
+
+    <div class="card">
+      <h2>8. Contact</h2>
+      <p>If you have questions about this Privacy Policy, please contact HCI Labs support at <a href="mailto:support@tilekiln.hcilabs.com">support@tilekiln.hcilabs.com</a>.</p>
+    </div>
+
+    <footer>
+      <p>
+        <a href="index.html">Home</a>
+        <a href="support.html">Support &amp; FAQ</a>
+      </p>
+      <p>&copy; 2026 HCI Labs. All rights reserved.</p>
+    </footer>
+  </div>
 </body>
 </html>
